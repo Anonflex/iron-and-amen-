@@ -174,7 +174,7 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
         analytics = (f'<script data-goatcounter="https://{esc(CONFIG["goatcounter_code"])}.goatcounter.com/count" '
                      'async src="https://gc.zgo.at/count.js"></script>')
     nav = "".join(f'<li><a href="{url(p)}"{" aria-current=\"page\"" if path.startswith(p) else ""}>{esc(n)}</a></li>' for n, p in NAV)
-    logo = (f'<img src="{url(CONFIG["logo_path"])}" alt="" width="36" height="36">' if CONFIG.get("logo_path")
+    logo = (f'<img class="logo" src="{url("/assets/img/logo-96.webp")}" alt="" width="40" height="40">' if CONFIG.get("logo_path")
             else '<span class="mark" aria-hidden="true">+</span>')
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -199,7 +199,7 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{esc(img)}">
-<link rel="icon" href="{FAVICON}">
+{icons()}
 <link rel="preload" href="{url('/assets/fonts/oswald.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{url('/assets/site.css')}?v={STAMP}">
 <link rel="alternate" type="application/rss+xml" title="{esc(site)} Blog" href="{url('/feed.xml')}">
@@ -221,7 +221,7 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div><p class="wordmark">IRON <em>&amp;</em> AMEN</p><p class="slogan">{esc(CONFIG['tagline'])}<br>{esc(CONFIG['tagline_2'])}</p>
+    <div><p class="brand">{logo}<span class="wordmark">IRON <em>&amp;</em> AMEN</span></p><p class="slogan">{esc(CONFIG['tagline'])}<br>{esc(CONFIG['tagline_2'])}</p>
       {store_button(campaign + '-footer')}</div>
     <div><h2>Read</h2><ul><li><a href="{url('/blog/')}">Blog</a></li><li><a href="{url('/christian-fitness/')}">Christian Fitness</a></li><li><a href="{url('/workout-programs/')}">Workout Programs</a></li><li><a href="{url('/exercise-guides/')}">Exercise Guides</a></li><li><a href="{url('/resources/')}">Fitness Resources</a></li></ul></div>
     <div><h2>App</h2><ul><li><a href="{url('/features/')}">Features</a></li><li><a href="{url('/download/')}">Download</a></li><li><a href="{url('/support.html')}">Support</a></li><li><a href="{url('/privacy.html')}">App privacy policy</a></li></ul></div>
@@ -236,6 +236,14 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
 
 
 STAMP = NOW.strftime("%Y%m%d%H%M")
+
+
+def icons() -> str:
+    if not CONFIG.get("logo_path"):
+        return f'<link rel="icon" href="{FAVICON}">'
+    return (f'<link rel="icon" type="image/png" sizes="32x32" href="{url("/assets/img/favicon-32.png")}">\n'
+            f'<link rel="icon" type="image/png" sizes="192x192" href="{url("/assets/img/logo-192.png")}">\n'
+            f'<link rel="apple-touch-icon" href="{url("/assets/img/apple-touch-icon.png")}">')
 
 # ----------------------------------------------------------------- schema
 
@@ -564,7 +572,12 @@ def social_card(slug, title, kicker):
     for ln in lines:
         d.text((60, y), ln, font=f_head, fill=(242, 237, 228))
         y += int(size * 1.12)
-    d.text((60, 545), "IRON & AMEN", font=f_mark, fill=(242, 237, 228))
+    lx = 60
+    if CONFIG.get("logo_path") and (ROOT / CONFIG["logo_path"].lstrip("/")).exists():
+        lg = Image.open(ROOT / CONFIG["logo_path"].lstrip("/")).convert("RGB").resize((64, 64), Image.LANCZOS)
+        im.paste(lg, (60, 545))
+        lx = 140
+    d.text((lx, 553), "IRON & AMEN", font=f_mark, fill=(242, 237, 228))
     d.text((W - 60 - d.textlength("Free on the App Store", font=f_kick), 550), "Free on the App Store", font=f_kick, fill=(212, 165, 55))
     im.save(out, "PNG")
     return True

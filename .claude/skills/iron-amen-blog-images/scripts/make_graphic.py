@@ -77,7 +77,13 @@ def frame(W, H):
 def footer(d, W, H, pad):
     f = font("oswald.ttf", 34, 700)
     d.rectangle([pad, H - 120, W - pad, H - 117], fill=GOLD)
-    d.text((pad, H - 95), "IRON & AMEN", font=f, fill=WHITE)
+    x = pad
+    logo = ROOT / "assets/img/logo-512.png"
+    if logo.exists():
+        lg = Image.open(logo).convert("RGB").resize((56, 56), Image.LANCZOS)
+        d._image.paste(lg, (pad, H - 100))
+        x = pad + 72
+    d.text((x, H - 95), "IRON & AMEN", font=f, fill=WHITE)
     s = font("oswald.ttf", 26, 500)
     t = "Your Strength. His Glory."
     d.text((W - pad - d.textlength(t, font=s), H - 90), t, font=s, fill=GOLD)

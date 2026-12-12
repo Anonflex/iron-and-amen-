@@ -5,7 +5,7 @@
 - Fonts: Oswald (headlines, uppercase), Source Serif 4 (verses, body). Both are in `_blog/fonts/`.
 - Mood: premium, serious, reverent, gritty gym. Dark backgrounds, single warm key light, gold accents, a touch of red.
 - Slogans: "Build Your Body. Strengthen Your Faith." · "Your Strength. His Glory."
-- Logo: the user's original file only (`logo_path` in `_blog/config.json`). Do not redraw, recolor or restyle it.
+- Logo: the original app icon only: `assets/img/logo-1024.png` (smaller sizes beside it; `logo_path` in `_blog/config.json`). A gold cross formed by a vertical bar over a silver loaded barbell on a dark background. Use it scaled, never redrawn, recolored or restyled.
 
 ## Christian modesty requirements (mandatory for every image with people)
 - **Men:** long sleeves, full-length pants, clean-shaven.

@@ -168,3 +168,5 @@ main>:last-child:not(.cta-band){margin-bottom:64px}
 .card p.eyebrow,.cta-band p.eyebrow{font:600 13px/1.2 var(--head);letter-spacing:.14em;margin:0 0 10px}
 .card p.eyebrow{color:var(--gold)}
 .page-head .chips{margin-bottom:28px}
+.brand .logo{width:40px;height:40px;border-radius:9px;display:block}
+.site-footer .brand{display:flex;align-items:center;gap:10px;margin:0}
