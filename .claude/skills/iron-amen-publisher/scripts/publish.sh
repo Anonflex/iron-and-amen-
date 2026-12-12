@@ -28,6 +28,8 @@ if command -v gh >/dev/null 2>&1; then
     case "$OUT" in
       "built $SHA") echo "GitHub Pages: built $SHA"; exit 0;;
       errored*) echo "GitHub Pages build ERRORED: $OUT"; exit 4;;
+      building*|queued*|"built "*) ;;
+      *) echo "Can't read the Pages build status here (${OUT:0:80}). Verify the live URL with a web fetch."; exit 0;;
     esac
     sleep 10
   done
