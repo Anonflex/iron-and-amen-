@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anonflex.github.io/iron-and-amen-/sitemap.xml

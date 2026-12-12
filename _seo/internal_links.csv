@@ -1,0 +1,29 @@
+source_url,destination_url,anchor_text,relationship,status,first_seen,last_checked
+/about/,/author/iron-and-amen-team/,editorial standards,page,ok,2026-12-11,2026-12-11
+/about/,/blog/,The blog,page,ok,2026-12-11,2026-12-11
+/about/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-11
+/about/,/contact/,Contact us,page,ok,2026-12-11,2026-12-11
+/about/,/exercise-guides/,Exercise guides,to-pillar,ok,2026-12-11,2026-12-11
+/about/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-11
+/blog/bible-verses-for-weightlifting/,/blog/how-to-track-progressive-overload/,how to track progressive overload,cross-cluster,ok,2026-12-11,2026-12-11
+/blog/bible-verses-for-weightlifting/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-11
+/blog/how-to-track-progressive-overload/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-11,2026-12-11
+/blog/how-to-track-progressive-overload/,/features/,features page,conversion,ok,2026-12-11,2026-12-11
+/blog/how-to-track-progressive-overload/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-11
+/christian-fitness/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting (KJV),page,ok,2026-12-11,2026-12-11
+/christian-fitness/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-11
+/contact/,/support.html,support page,page,ok,2026-12-11,2026-12-11
+/download/,/contact/,contact us,page,ok,2026-12-11,2026-12-11
+/download/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-11
+/download/,/support.html,support,page,ok,2026-12-11,2026-12-11
+/exercise-guides/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-11
+/exercise-guides/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-11
+/features/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-11
+/privacy/,/contact/,contact page,page,ok,2026-12-11,2026-12-11
+/privacy/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-11
+/resources/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,page,ok,2026-12-11,2026-12-11
+/resources/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-11
+/resources/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-11
+/resources/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-11
+/workout-programs/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-11
+/workout-programs/,/features/,See all features,conversion,ok,2026-12-11,2026-12-11

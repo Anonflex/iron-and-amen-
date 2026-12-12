@@ -1,0 +1,7 @@
+# GitHub Pages runs Jekyll on this repo only to publish files as-is.
+# Folders starting with "_" or "." (_blog, _seo, .claude) are never published.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - "*.py"
+  - "*.sh"
