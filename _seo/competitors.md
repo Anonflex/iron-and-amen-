@@ -29,6 +29,7 @@ Last reviewed: 2026-12-11. Method: web search sampling and App Store listings. N
 | GotQuestions, Compelling Truth, Desiring God, Beliefnet | Win "Christian bodybuilding / is bodybuilding a sin". Theologically solid but not practical. Our gap: theology + training practice + honest pride checks. |
 | Revelation Wellness, FaithFit, Hypuro Fit (Catholic), coach apps on Playbook/TrainHeroic | Faith-fitness brands focused on classes, devotionals or coaching. None is a free strength logbook. |
 | Faith & Fit, Jesus Fitness and other small App Store apps | Appear for "christian workout app". Comparison article must describe them only from their current listings. |
+| Checked 2026-12-14 (US App Store listings + lookup) for /blog/best-christian-workout-apps/ | Faith & Fit (Premium $4.99/wk, $14.99/mo, $79.99/yr; AI plans), Hypuro Fit (Catholic, free download, nutrition tracker), Iron Saints (Catholic men, free, iOS 26+), Warriors of Christ (men, free, 1 rating), TreeFit (women, $28.00/mo or $179.99/yr), Faithful Fitness Community ($27.99/mo or $199.99/yr per description). None of their listings mention set/rep/weight logging: our clearest differentiator. Jesus Fitness App (id6753999543) returned no US listing; left out. Recheck prices quarterly. |
 
 ## Content gaps to own
 

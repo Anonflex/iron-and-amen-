@@ -48,9 +48,9 @@ references:
   - title: "Faithful Fitness Community on the App Store"
     url: "https://apps.apple.com/app/id1553319077"
     publisher: "Apple App Store"
-  - title: "Physical Activity Guidelines for Americans"
-    url: "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
-    publisher: "U.S. Office of Disease Prevention and Health Promotion"
+  - title: "Adult Activity: An Overview"
+    url: "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"
+    publisher: "U.S. Centers for Disease Control and Prevention"
 ---
 
 The best Christian workout app is the one that fits the way you actually train. If you want someone to hand you a guided plan with a devotional attached, a subscription app built around themed programs or a community may suit you. If you already know how to lift and want a place to log every set with Scripture alongside it, a free logbook is the better fit. Below we compare seven faith-based fitness apps on what matters: price, what the faith content looks like, whether you can log your lifts, and who each app is really for.
@@ -165,7 +165,7 @@ Run through these questions before you download anything.
 5. **Can you turn things off?** Some days you just want to log your squats. Check whether notifications, verses and community features are optional.
 6. **What happens to your data?** Read the App Privacy section of the listing, and check whether you can export your workout history if you ever leave.
 
-Whichever app you pick, talk to your doctor before starting a new training program if you have a health condition, an injury, or you haven't exercised in a long time. The US Physical Activity Guidelines recommend muscle-strengthening activity for all major muscle groups at least two days a week for adults, so any app that gets you training consistently is a step in the right direction.
+Whichever app you pick, talk to your doctor before starting a new training program if you have a health condition, an injury, or you haven't exercised in a long time. The CDC recommends that adults do muscle-strengthening activity that works all major muscle groups on two or more days a week, so any app that gets you training consistently is a step in the right direction.
 
 ## Why we built Iron & Amen
 

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-14",
  "articles": {
-  "published": 2,
+  "published": 3,
   "scheduled_or_draft_files": 0,
   "list": [
    {
@@ -19,16 +19,18 @@
     "live": true,
     "category": "workout-tracking",
     "primary_keyword": "how to track progressive overload"
+   },
+   {
+    "title": "Best Christian Workout Apps: An Honest Comparison",
+    "slug": "best-christian-workout-apps",
+    "date": "2026-12-14",
+    "live": true,
+    "category": "app-comparisons",
+    "primary_keyword": "christian workout app"
    }
   ]
  },
  "upcoming": [
-  {
-   "publish_date": "2026-12-14",
-   "title": "Best Christian Workout Apps: An Honest Comparison",
-   "primary_keyword": "christian workout app",
-   "status": "planned"
-  },
   {
    "publish_date": "2026-12-17",
    "title": "Is Bodybuilding a Sin? Pride, Vanity and Lifting to God's Glory",
@@ -70,6 +72,12 @@
    "title": "What Does the Bible Say About Exercise?",
    "primary_keyword": "what does the bible say about exercise",
    "status": "planned"
+  },
+  {
+   "publish_date": "2027-01-11",
+   "title": "Best Free Workout Tracker Apps for iPhone (No Subscription Needed)",
+   "primary_keyword": "best free workout tracker app",
+   "status": "planned"
   }
  ],
  "keywords": {
@@ -83,7 +91,7 @@
     "keyword_difficulty": "",
     "opportunity_score": "100",
     "score_basis": "provisional: no volume/KD yet",
-    "assigned_to": "calendar #3"
+    "assigned_to": "blog/best-christian-workout-apps"
    },
    {
     "keyword": "christian fitness app",
@@ -92,7 +100,7 @@
     "keyword_difficulty": "",
     "opportunity_score": "100",
     "score_basis": "provisional: no volume/KD yet",
-    "assigned_to": "calendar #3"
+    "assigned_to": "blog/best-christian-workout-apps"
    },
    {
     "keyword": "christian fitness program",
@@ -214,7 +222,7 @@
   ]
  },
  "links": {
-  "in_body_links": 28,
+  "in_body_links": 36,
   "broken": 0,
   "orphans": "none"
  },

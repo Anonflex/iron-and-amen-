@@ -1,9 +1,9 @@
 # Iron & Amen SEO dashboard
-Generated 2026-12-11 from real data files only.
+Generated 2026-12-14 from real data files only.
 
 | Metric | Value |
 |---|---|
-| Published articles | 2 |
+| Published articles | 3 |
 | Indexed articles | _Search Console indexing export: not connected_ |
 | Organic clicks | _Search Console: not connected_ |
 | Organic impressions | — |
@@ -12,13 +12,12 @@ Generated 2026-12-11 from real data files only.
 | App Store button clicks | _analytics: not connected_ |
 | Confirmed downloads (App Store campaigns) | _campaign links: not set up_ |
 | Keywords tracked / with volume+KD | 106 / 0 |
-| In-body internal links / broken | 28 / 0 |
+| In-body internal links / broken | 36 / 0 |
 | Orphan articles | none |
 | API spend to date | $0.00 |
 
 ## Upcoming
 
-- 2026-12-14: Best Christian Workout Apps: An Honest Comparison (christian workout app) [planned]
 - 2026-12-17: Is Bodybuilding a Sin? Pride, Vanity and Lifting to God's Glory (is bodybuilding a sin) [planned]
 - 2026-12-21: Push Pull Legs Split: A Beginner's Guide With a Free Template (push pull legs split) [planned]
 - 2026-12-24: Bible Verses for Strength (KJV) When You Feel Weak (bible verses for strength) [planned]
@@ -26,13 +25,14 @@ Generated 2026-12-11 from real data files only.
 - 2026-12-31: Christian Fitness Goals for the New Year That Honor God (christian new year fitness goals) [planned]
 - 2027-01-04: 3-Day Full Body Workout Split for Beginners (3 day workout split) [planned]
 - 2027-01-07: What Does the Bible Say About Exercise? (what does the bible say about exercise) [planned]
+- 2027-01-11: Best Free Workout Tracker Apps for iPhone (No Subscription Needed) (best free workout tracker app) [planned]
 
 ## Top keyword opportunities
 
 | Keyword | Vol | KD | Score | Basis | Assigned |
 |---|---|---|---|---|---|
-| christian workout app | — | — | 100 | provisional: no volume/KD yet | calendar #3 |
-| christian fitness app | — | — | 100 | provisional: no volume/KD yet | calendar #3 |
+| christian workout app | — | — | 100 | provisional: no volume/KD yet | blog/best-christian-workout-apps |
+| christian fitness app | — | — | 100 | provisional: no volume/KD yet | blog/best-christian-workout-apps |
 | christian fitness program | — | — | 100 | provisional: no volume/KD yet |  |
 | workout log app | — | — | 100 | provisional: no volume/KD yet |  |
 | workout log app free | — | — | 100 | provisional: no volume/KD yet | calendar #11 |
