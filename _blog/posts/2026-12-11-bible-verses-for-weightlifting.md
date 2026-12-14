@@ -233,4 +233,4 @@ Two bonus passages belong in every lifter's memory. On spotting: "For if they fa
 - **Train with someone.** Proverbs 27:17 works best in person.
 - **Read the context.** Look up the full chapter of any verse that speaks to you, so you know what God actually said.
 
-Iron & Amen was built for this rhythm. It shows a daily King James verse, and its rest timer keeps running on your Lock Screen with an encouraging verse while you recover between sets. [Download Iron & Amen free](APP_STORE_URL), or read more about [Christian fitness](/christian-fitness/) and how we think about training to the glory of God.
+Iron & Amen was built for this rhythm. It shows a daily King James verse, and its rest timer keeps running on your Lock Screen with an encouraging verse while you recover between sets. (Weighing your options? We compared [seven Christian fitness apps](/blog/best-christian-workout-apps/) side by side.) [Download Iron & Amen free](APP_STORE_URL), or read more about [Christian fitness](/christian-fitness/) and how we think about training to the glory of God.

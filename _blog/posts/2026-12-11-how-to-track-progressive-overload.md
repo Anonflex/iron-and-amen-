@@ -129,7 +129,7 @@ If anything hurts in a sharp or unusual way, stop that exercise and talk to a do
 | Spreadsheet | Flexible, great charts | Awkward to fill in between sets on a phone |
 | Workout app | Last session is on screen as you log; timers and history built in | Some apps lock history or routines behind a subscription |
 
-Any of them work if you use them every session. The best tracker is the one you'll actually open between sets.
+Any of them work if you use them every session. The best tracker is the one you'll actually open between sets. If you'd like Scripture alongside your log, we've put together an [honest comparison of Christian workout apps](/blog/best-christian-workout-apps/), free and paid.
 
 ## How Iron & Amen tracks progressive overload
 
