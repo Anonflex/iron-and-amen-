@@ -180,6 +180,6 @@ No app will make you godly, and Scripture is honest about where exercise ranks:
 > For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.
 > — 1 Timothy 4:8
 
-Paul doesn't say exercise is worthless. He says its profit is small next to godliness, which reaches into eternity. The best Christian fitness app is the one that helps you keep training in that place: useful, disciplined, and never more important than the Lord. "And whatsoever ye do, do it heartily, as to the Lord, and not unto men" (Colossians 3:23).
+Paul doesn't say exercise is worthless. He says its profit is small next to godliness, which reaches into eternity. The best Christian fitness app is the one that helps you keep training in that place: useful, disciplined, and never more important than the Lord. (If you've wondered where that line sits, we wrote about [pride, vanity and whether bodybuilding is a sin](/blog/is-bodybuilding-a-sin/).) "And whatsoever ye do, do it heartily, as to the Lord, and not unto men" (Colossians 3:23).
 
 For Scripture to carry into your next session, read our [Bible verses for weightlifting](/blog/bible-verses-for-weightlifting/), or start with our guide to [Christian fitness](/christian-fitness/). You can also browse every [app comparison](/blog/category/app-comparisons/) as we add more.

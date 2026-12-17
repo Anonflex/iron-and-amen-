@@ -229,7 +229,7 @@ Two bonus passages belong in every lifter's memory. On spotting: "For if they fa
 
 - **Pick one verse a week.** Write it at the top of your workout log and read it between sets until you know it by heart.
 - **Pray before you lift.** Thank God for the body and strength you have today, and ask for humility whether the session goes well or badly.
-- **Check your motive.** If you notice pride or envy creeping in, Jeremiah 9:23–24 and 1 Samuel 16:7 are a quick reset.
+- **Check your motive.** If you notice pride or envy creeping in, Jeremiah 9:23–24 and 1 Samuel 16:7 are a quick reset. For a fuller answer on vanity, comparison and the mirror, read [is bodybuilding a sin?](/blog/is-bodybuilding-a-sin/)
 - **Train with someone.** Proverbs 27:17 works best in person.
 - **Read the context.** Look up the full chapter of any verse that speaks to you, so you know what God actually said.
 
