@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "articles": {
-  "published": 3,
+  "published": 4,
   "scheduled_or_draft_files": 0,
   "list": [
    {
@@ -27,16 +27,18 @@
     "live": true,
     "category": "app-comparisons",
     "primary_keyword": "christian workout app"
+   },
+   {
+    "title": "Is Bodybuilding a Sin? Pride, Vanity and Lifting to God's Glory",
+    "slug": "is-bodybuilding-a-sin",
+    "date": "2026-12-17",
+    "live": true,
+    "category": "christian-fitness",
+    "primary_keyword": "is bodybuilding a sin"
    }
   ]
  },
  "upcoming": [
-  {
-   "publish_date": "2026-12-17",
-   "title": "Is Bodybuilding a Sin? Pride, Vanity and Lifting to God's Glory",
-   "primary_keyword": "is bodybuilding a sin",
-   "status": "planned"
-  },
   {
    "publish_date": "2026-12-21",
    "title": "Push Pull Legs Split: A Beginner's Guide With a Free Template",
@@ -77,6 +79,12 @@
    "publish_date": "2027-01-11",
    "title": "Best Free Workout Tracker Apps for iPhone (No Subscription Needed)",
    "primary_keyword": "best free workout tracker app",
+   "status": "planned"
+  },
+  {
+   "publish_date": "2027-01-14",
+   "title": "Christian Gym Motivation: 10 Ways to Keep Going When You Want to Quit",
+   "primary_keyword": "christian gym motivation",
    "status": "planned"
   }
  ],
@@ -222,7 +230,7 @@
   ]
  },
  "links": {
-  "in_body_links": 36,
+  "in_body_links": 43,
   "broken": 0,
   "orphans": "none"
  },
