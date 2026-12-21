@@ -158,7 +158,7 @@ If progress photos feed comparison or discouragement, stop taking them for a sea
 
 ### Put worship and family on the calendar first
 
-Schedule church, family time and serving before you schedule training, then fit training around them. If your program can't survive a Sunday off or a busy week, it's the program that needs to change.
+Schedule church, family time and serving before you schedule training, then fit training around them. If your program can't survive a Sunday off or a busy week, it's the program that needs to change. A [rotating push pull legs split](/blog/push-pull-legs-split/), where each workout follows the last instead of belonging to a weekday, is one way to build in that flexibility.
 
 ### Pray before and after you lift
 

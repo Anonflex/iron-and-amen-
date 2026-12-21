@@ -36,7 +36,7 @@ Upper/lower gives each muscle two sessions a week while keeping workouts a manag
 
 ## Five or six days: push / pull / legs
 
-Push days train chest, shoulders and triceps; pull days train back and biceps; leg days train quads, hamstrings, glutes and calves. Run it once through in three days and repeat, with a rest day where you need it. It's popular for a reason, but it asks for more time each week.
+Push days train chest, shoulders and triceps; pull days train back and biceps; leg days train quads, hamstrings, glutes and calves. Run it once through in three days and repeat, with a rest day where you need it. It's popular for a reason, but it asks for more time each week. Our [push pull legs guide for beginners](/blog/push-pull-legs-split/) has a free template, three schedule options and a simple way to progress.
 
 ## Make any program work
 
