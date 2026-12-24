@@ -36,6 +36,7 @@ Lifters love Philippians 4:13, "I can do all things through Christ which strengt
 ## Start here
 
 - [Bible verses for weightlifting (KJV)](/blog/bible-verses-for-weightlifting/): Scripture for the gym, in context.
+- [Bible verses for strength (KJV)](/blog/bible-verses-for-strength/): Scripture for when you feel weak, afraid, worn out or grieving.
 - [How to track progressive overload](/blog/how-to-track-progressive-overload/): the practical side of disciplined training.
 - [Best Christian workout apps](/blog/best-christian-workout-apps/): an honest comparison of faith-based fitness apps.
 - [Is bodybuilding a sin?](/blog/is-bodybuilding-a-sin/): pride, vanity and how to keep lifting in its place.

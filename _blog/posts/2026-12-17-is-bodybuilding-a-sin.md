@@ -187,6 +187,6 @@ Every training feature is free. The app shows ads outside of workouts, and an op
 
 Bodybuilding isn't a sin. Pride is, vanity is, and putting anything before God is. The same barbell can feed any of those or become a daily place to practice gratitude, discipline and humility. The difference is the heart, and the heart is exactly what God looks at.
 
-So keep lifting. Keep it in its place. And when you're tempted to glory in your own might, remember where real boasting belongs: "let him that glorieth glory in this, that he understandeth and knoweth me" (Jeremiah 9:24).
+So keep lifting. Keep it in its place. And when you're tempted to glory in your own might, remember where real boasting belongs: "let him that glorieth glory in this, that he understandeth and knoweth me" (Jeremiah 9:24). And on the days you feel anything but mighty, Scripture speaks to that too: here are [Bible verses for strength when you feel weak](/blog/bible-verses-for-strength/).
 
 For Scripture to take into your next session, read our [25 KJV Bible verses for weightlifting](/blog/bible-verses-for-weightlifting/), or start with our overview of [Christian fitness and training to the glory of God](/christian-fitness/).

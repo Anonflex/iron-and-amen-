@@ -11,7 +11,7 @@ author: iron-and-amen-team
 category: christian-fitness
 tags: [bible verses, kjv, motivation, christian fitness, weightlifting]
 primary_keyword: bible verses for weightlifting
-secondary_keywords: [bible verses about lifting weights, bible verse about working out, bible verses for strength, bible verses for athletes, kjv bible verses about exercise]
+secondary_keywords: [bible verses about lifting weights, bible verse about working out, bible verses for athletes, kjv bible verses about exercise]
 status: published
 image_suggestion: "Open King James Bible resting on a weight bench next to chalk and a pair of dumbbells; dark gym, single warm gold light, red accent; no people."
 featured_image_alt: "Open King James Bible on a weight bench beside dumbbells"
@@ -50,7 +50,7 @@ Below are 25 King James verses for lifters, grouped by what you're facing. For e
 > He giveth power to the faint; and to them that have no might he increaseth strength.
 > — Isaiah 40:29
 
-**Context:** Two verses earlier in the same passage. God's strength is given to the faint, which means weakness is not a disqualification. It's the place He meets you.
+**Context:** Two verses earlier in the same passage. God's strength is given to the faint, which means weakness is not a disqualification. It's the place He meets you. When the weakness is fear, grief or exhaustion outside the gym, these [KJV verses for strength when you feel weak](/blog/bible-verses-for-strength/) go further.
 
 ### 3. Psalm 18:32
 
