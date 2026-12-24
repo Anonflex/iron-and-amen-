@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-24",
  "articles": {
-  "published": 5,
+  "published": 6,
   "scheduled_or_draft_files": 0,
   "list": [
    {
@@ -43,16 +43,18 @@
     "live": true,
     "category": "workout-programs",
     "primary_keyword": "push pull legs split"
+   },
+   {
+    "title": "Bible Verses for Strength (KJV) When You Feel Weak",
+    "slug": "bible-verses-for-strength",
+    "date": "2026-12-24",
+    "live": true,
+    "category": "christian-fitness",
+    "primary_keyword": "bible verses for strength"
    }
   ]
  },
  "upcoming": [
-  {
-   "publish_date": "2026-12-24",
-   "title": "Bible Verses for Strength (KJV) When You Feel Weak",
-   "primary_keyword": "bible verses for strength",
-   "status": "planned"
-  },
   {
    "publish_date": "2026-12-28",
    "title": "Beginner Gym Workout Plan: Your First 12 Weeks",
@@ -93,6 +95,12 @@
    "publish_date": "2027-01-18",
    "title": "Hevy Alternatives: Free Workout Trackers Compared",
    "primary_keyword": "hevy alternatives",
+   "status": "planned"
+  },
+  {
+   "publish_date": "2027-01-21",
+   "title": "Your Body Is a Temple: What 1 Corinthians 6:19-20 Really Means",
+   "primary_keyword": "body is a temple bible verse",
    "status": "planned"
   }
  ],
@@ -238,7 +246,7 @@
   ]
  },
  "links": {
-  "in_body_links": 51,
+  "in_body_links": 57,
   "broken": 0,
   "orphans": "none"
  },
