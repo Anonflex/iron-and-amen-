@@ -6,7 +6,7 @@ description: "21 King James Bible verses for strength when you feel weak, afraid
 dek: "King James Scripture for the days your strength runs out, grouped by what you're facing, with the context behind every verse."
 slug: bible-verses-for-strength
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 author: iron-and-amen-team
 category: christian-fitness
 tags: [bible verses, kjv, strength, encouragement, christian living]
@@ -228,9 +228,9 @@ Some days the weakness is physical: a missed lift, a stalled program, a long lay
 
 ## Keep Scripture close with Iron & Amen
 
-Iron & Amen is a free iPhone workout logbook for Christians who lift. It shows a daily King James verse, offers Bible reading plans, and has a prayer journal and prayer requests you can come back to and mark as answered. You can send encouragement cards to a friend who's having a hard week, and the rest timer on your Lock Screen shows an encouraging verse between sets. Every faith feature can be turned off in Settings, and you can see them all on the [Iron & Amen features page](/features/).
+Iron & Amen is a free workout logbook for Christians who lift, on iPhone and Android. It shows a daily King James verse, offers Bible reading plans, and has a prayer journal and prayer requests you can come back to and mark as answered. You can send encouragement cards to a friend who's having a hard week, and the rest timer on your Lock Screen shows an encouraging verse between sets. Every faith feature can be turned off in Settings, and you can see them all on the [Iron & Amen features page](/features/).
 
-Every training feature is free. The app shows ads outside of workouts, and an optional Supporter subscription removes them. [Download Iron & Amen free](APP_STORE_URL).
+Every training feature is free. The app shows ads outside of workouts, and an optional Supporter subscription removes them. Download Iron & Amen free from the [App Store](APP_STORE_URL) or [Google Play](GOOGLE_PLAY_URL).
 
 ## Strength for today
 

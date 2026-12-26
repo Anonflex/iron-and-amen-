@@ -1,12 +1,12 @@
 ---
 title: "Best Christian Workout Apps: An Honest Comparison"
-seo_title: "Best Christian Workout Apps for iPhone: Honest Comparison"
+seo_title: "Best Christian Workout Apps: An Honest Comparison"
 card_title: "Best Christian Workout Apps"
 description: "Looking for a Christian workout app? We compare seven faith-based fitness apps on price, Scripture, programs and workout logging, checked on the App Store."
 dek: "Seven faith-based fitness apps, what each one is actually built for, and how to pick the one you'll still be using in March."
 slug: best-christian-workout-apps
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-26
 author: iron-and-amen-team
 category: app-comparisons
 tags: [christian fitness, workout apps, app comparison, faith and fitness]
@@ -55,7 +55,7 @@ references:
 
 The best Christian workout app is the one that fits the way you actually train. If you want someone to hand you a guided plan with a devotional attached, a subscription app built around themed programs or a community may suit you. If you already know how to lift and want a place to log every set with Scripture alongside it, a free logbook is the better fit. Below we compare seven faith-based fitness apps on what matters: price, what the faith content looks like, whether you can log your lifts, and who each app is really for.
 
-One disclosure up front: we make Iron & Amen, one of the apps on this list. We've tried to be fair to the others. Every fact about another app comes from its own US App Store listing, checked in December 2026. Where a listing doesn't say something, we say so instead of guessing.
+One disclosure up front: we make Iron & Amen, one of the apps on this list. We've tried to be fair to the others. Every fact about another app comes from its own US App Store listing, checked in December 2026. We didn't check whether the other six are also on Android. Where a listing doesn't say something, we say so instead of guessing.
 
 ## The short answer
 
@@ -73,7 +73,7 @@ Prices are as listed on the US App Store when we checked in December 2026. They 
 
 | App | Best for | Price | Logs sets, reps and weight? | Requires |
 |---|---|---|---|---|
-| Iron & Amen | Lifters who want a full logbook | Free with ads; optional Supporter $1.99/month or $19.99/year removes ads | Yes | iOS 17+ |
+| Iron & Amen | Lifters who want a full logbook | Free with ads; optional Supporter $1.99/month or $19.99/year removes ads | Yes | iOS 17+ or Android 8+ |
 | Faith & Fit | Themed plans and AI-generated workouts | Free download; Premium $4.99/week, $14.99/month or $79.99/year | Listing doesn't say | iOS 17+ |
 | Hypuro Fit | Catholic programs and nutrition | Free download | Listing doesn't say | iOS 15.6+ |
 | Iron Saints | Catholic men, brotherhood | Free download | Listing doesn't say | iOS 26+ |
@@ -87,7 +87,7 @@ Prices are as listed on the US App Store when we checked in December 2026. They 
 
 ### Iron & Amen: a free strength logbook with Scripture
 
-Iron & Amen is a strength-training logbook for iPhone. When you log an exercise, last session's sets sit right above today's, so you always know the number to beat, and the app highlights a set when you beat it by a rep. It includes 24 programs in six families, each available as a 12-week block, next-set targets with a "Why this target?" explanation, an RPE field, a warm-up planner and a rest timer that keeps running on your Lock Screen.
+Iron & Amen is a strength-training logbook for iPhone and Android. When you log an exercise, last session's sets sit right above today's, so you always know the number to beat, and the app highlights a set when you beat it by a rep. It includes 24 programs in six families, each available as a 12-week block, next-set targets with a "Why this target?" explanation, an RPE field, a warm-up planner and a rest timer that keeps running on your Lock Screen.
 
 The faith features are a daily King James Version verse, Bible reading plans, a weekly planning tool, prayer requests, a prayer journal and encouragement cards. Every faith feature can be turned off in Settings. There's no account to create, and you can import your history from Strong or Hevy.
 
@@ -169,9 +169,9 @@ Whichever app you pick, talk to your doctor before starting a new training progr
 
 ## Why we built Iron & Amen
 
-We built Iron & Amen because we wanted a serious lifting logbook that didn't treat our faith as an afterthought or a paywalled extra. Every training feature is free: last-session comparisons, 24 programs with 12-week blocks, the "Deal Me Three" workout builder, per-gym machine history, Partner Mode, Apple Health and Apple Watch support, and CSV export. The daily KJV verse and the verse on your Lock Screen rest timer are there to turn your attention back to the Lord while you recover.
+We built Iron & Amen because we wanted a serious lifting logbook that didn't treat our faith as an afterthought or a paywalled extra. Every training feature is free: last-session comparisons, 24 programs with 12-week blocks, the "Deal Me Three" workout builder, per-gym machine history, Partner Mode, Apple Health and Apple Watch support on iPhone, and CSV export. The daily KJV verse and the verse on your Lock Screen rest timer are there to turn your attention back to the Lord while you recover.
 
-If that sounds like what you've been looking for, [download Iron & Amen free](APP_STORE_URL) and log your next workout. If one of the other apps fits you better, use it. We'd rather you train faithfully somewhere than not at all.
+If that sounds like what you've been looking for, download Iron & Amen free from the [App Store](APP_STORE_URL) or [Google Play](GOOGLE_PLAY_URL) and log your next workout. If one of the other apps fits you better, use it. We'd rather you train faithfully somewhere than not at all.
 
 ## Training for the life that's coming
 

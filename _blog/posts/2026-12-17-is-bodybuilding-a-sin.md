@@ -6,7 +6,7 @@ description: "Is bodybuilding a sin? No, but pride, vanity and idolatry can be. 
 dek: "Building muscle isn't forbidden. What Scripture warns about is the heart behind it, and that's something you can check every time you train."
 slug: is-bodybuilding-a-sin
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-26
 author: iron-and-amen-team
 category: christian-fitness
 tags: [christian fitness, bodybuilding, pride, kjv, christian living]
@@ -179,9 +179,9 @@ A safety note: if you're new to training, returning after injury, or managing a 
 
 ## How Iron & Amen fits this
 
-Iron & Amen is a free iPhone workout logbook built for Christians who lift, and several of its features line up with the habits above. Your previous session's sets sit right above today's, so the number you're chasing is your own, not someone else's. A daily King James verse, Bible reading plans, prayer requests and a prayer journal keep Scripture close to your training, and you can turn every faith feature off in Settings if you'd rather keep things simple. Programs include smart recovery weeks, which helps with the temptation to never take a step back.
+Iron & Amen is a free workout logbook for iPhone and Android, built for Christians who lift, and several of its features line up with the habits above. Your previous session's sets sit right above today's, so the number you're chasing is your own, not someone else's. A daily King James verse, Bible reading plans, prayer requests and a prayer journal keep Scripture close to your training, and you can turn every faith feature off in Settings if you'd rather keep things simple. Programs include smart recovery weeks, which helps with the temptation to never take a step back.
 
-Every training feature is free. The app shows ads outside of workouts, and an optional Supporter subscription removes them. You can see the full list on the [Iron & Amen features page](/features/), or [download Iron & Amen free](APP_STORE_URL) and log your next session with a prayer before the first set.
+Every training feature is free. The app shows ads outside of workouts, and an optional Supporter subscription removes them. You can see the full list on the [Iron & Amen features page](/features/), or download Iron & Amen free from the [App Store](APP_STORE_URL) or [Google Play](GOOGLE_PLAY_URL) and log your next session with a prayer before the first set.
 
 ## Your strength, His glory
 
