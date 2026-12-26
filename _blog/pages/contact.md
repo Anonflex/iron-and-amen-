@@ -11,7 +11,7 @@ no_cta: true
 
 ## App help and bug reports
 
-Open a request on our [help page on GitHub](https://github.com/Anonflex/iron-and-amen-/issues). Please include your iPhone model and iOS version. Common questions are answered on the [support page](/support.html).
+Open a request on our [help page on GitHub](https://github.com/Anonflex/iron-and-amen-/issues). Please include your phone model and its iOS or Android version. Common questions are answered on the [support page](/support.html).
 
 ## Corrections
 
@@ -19,4 +19,4 @@ If you spot a mistake in an article, whether a misquoted verse, an outdated fact
 
 ## Reviews
 
-If Iron & Amen has helped your training, a rating or review on the [App Store](APP_STORE_URL) helps other believers find it.
+If Iron & Amen has helped your training, a rating or review on the [App Store](APP_STORE_URL) or [Google Play](GOOGLE_PLAY_URL) helps other believers find it.

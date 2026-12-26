@@ -1,7 +1,7 @@
 ---
 title: "Website Privacy Policy"
 short_title: Website privacy
-description: "How the Iron & Amen website handles your information: hosting, analytics, and links to the App Store. The app has its own privacy policy."
+description: "How the Iron & Amen website handles your information: hosting, analytics, and links to the app stores. The app has its own privacy policy."
 permalink: /privacy/
 eyebrow: Privacy
 dek: "This policy covers this website. The Iron & Amen app has its own privacy policy."
@@ -23,9 +23,9 @@ The site is hosted on GitHub Pages. Like most web hosts, GitHub may log technica
 
 {{ANALYTICS}}
 
-## Links to the App Store and other sites
+## Links to the app stores and other sites
 
-Download buttons take you to Apple's App Store, which has its own privacy policy. When you leave this site, the other site's policy applies.
+Download buttons take you to Apple's App Store or Google Play, which have their own privacy policies. When you leave this site, the other site's policy applies.
 
 ## Fonts
 

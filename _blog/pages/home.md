@@ -1,11 +1,11 @@
 ---
-title: "Iron & Amen: Free Christian Workout Tracker for iPhone"
-seo_title: "Iron & Amen: Free Christian Workout Tracker for iPhone"
-description: "Iron & Amen is a free iPhone workout logbook for Christians who lift: beat last session's sets, follow 24 programs, and train with a daily King James verse."
+title: "Iron & Amen: Free Christian Workout Tracker"
+seo_title: "Iron & Amen: Free Christian Workout Tracker"
+description: "Iron & Amen is a free iPhone and Android workout log for Christians who lift: beat last session's sets, follow 24 programs, and train with a daily King James verse."
 permalink: /
 template: home
 headline: "Build your body. Strengthen your faith."
-dek: "A free iPhone workout logbook for Christians who lift, plus practical guides to training hard and keeping Christ first."
+dek: "A free workout logbook for Christians who lift, on iPhone and Android, plus practical guides to training hard and keeping Christ first."
 verse_text: "Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."
 verse_ref: "1 Corinthians 10:31"
 ---

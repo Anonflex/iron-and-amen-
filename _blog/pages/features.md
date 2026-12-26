@@ -5,12 +5,12 @@ seo_title: "Iron & Amen Features: Free Workout Logbook for Christians"
 description: "Every Iron & Amen feature: last-session comparisons, 24 programs, Studio Mode, rest timer with Scripture, Apple Health and Watch, import from Strong or Hevy."
 permalink: /features/
 eyebrow: The app
-dek: "A complete strength-training logbook for iPhone. Every training feature is free."
+dek: "A complete strength-training logbook for iPhone and Android. Every training feature is free."
 schema: app
 ---
 
 <div class="callout" markdown="1">
-**Requirements:** iPhone with iOS 17.0 or later. Available in English and Spanish. Free, with an optional Supporter subscription that removes ads.
+**Requirements:** iPhone with iOS 17.0 or later, or a phone with Android 8.0 or later. Available in English and Spanish. Free, with an optional Supporter subscription that removes ads.
 </div>
 
 ## Logging that pushes you forward
@@ -56,4 +56,4 @@ schema: app
 
 Iron & Amen is free because it shows ads, which never appear during a workout or in the Journal. An optional **Supporter** subscription removes ads; all training features stay free either way. There's no account to create. For details on data and advertising, read the [app privacy policy](/privacy.html).
 
-Ready to train? [Download Iron & Amen free](APP_STORE_URL).
+Ready to train? Download Iron & Amen free from the [App Store](APP_STORE_URL) or [Google Play](GOOGLE_PLAY_URL).

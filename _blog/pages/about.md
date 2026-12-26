@@ -1,7 +1,7 @@
 ---
 title: "About Iron & Amen"
 short_title: About
-description: "Iron & Amen is a free iPhone workout logbook made for Christians who lift. Here is why it exists, what we believe, and how this blog is written."
+description: "Iron & Amen is a free iPhone and Android workout logbook made for Christians who lift. Here is why it exists, what we believe, and how this blog is written."
 permalink: /about/
 eyebrow: About
 dek: "A bodybuilding logbook for Christians who lift, made by a lifter who wanted training and faith in the same place."
@@ -12,7 +12,7 @@ schema: about
 
 Most workout apps treat faith as something you leave in the parking lot. Iron & Amen started from the opposite idea: that training your body can be one more way to honor God, and that a gym logbook can remind you of that between sets.
 
-The app began as a personal tool for its developer's own workouts, written in Swift for iPhone. It grew into a full training logbook with programs, progress tracking and Apple Health sync, released on the App Store in December 2026 under the Acts2animated name.
+The app began as a personal tool for its developer's own workouts, written in Swift for iPhone. It grew into a full training logbook with programs, progress tracking and Apple Health sync, released on the App Store in December 2026 under the Acts2animated name. The Android version followed on Google Play later that month.
 
 ## What we believe about training
 

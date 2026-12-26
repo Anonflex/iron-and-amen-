@@ -104,6 +104,12 @@ def postprocess(h: str, campaign: str) -> str:
                lambda m: f'href="{esc(app_store_link(campaign))}" class="app-link" '
                          f'data-goatcounter-click="appstore-{esc(campaign)}" '
                          f'data-goatcounter-title="App Store click: {esc(campaign)}"', h)
+    # Google Play placeholder, and a line holding only STORE_BUTTONS -> both store buttons
+    h = re.sub(r'href="GOOGLE_PLAY_URL"',
+               lambda m: f'href="{esc(CONFIG["google_play_url"])}" class="app-link" '
+                         f'data-goatcounter-click="googleplay-{esc(campaign)}" '
+                         f'data-goatcounter-title="Google Play click: {esc(campaign)}"', h)
+    h = h.replace("<p>STORE_BUTTONS</p>", f'<div class="cta-actions">{store_buttons(campaign)}</div>')
     # root-relative internal links get the base path
     h = re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{BASE_PATH}/', h)
     # external links open safely; mark outbound
@@ -144,12 +150,23 @@ def store_button(campaign: str, label: str = "Download free on the App Store", c
             f'<span class="btn-kicker">iPhone</span>{esc(label)}</a>')
 
 
+def play_button(campaign: str, label: str = "Get it free on Google Play", cls: str = "btn btn-store") -> str:
+    return (f'<a class="{cls} app-link" href="{esc(CONFIG["google_play_url"])}" '
+            f'data-goatcounter-click="googleplay-{esc(campaign)}" '
+            f'data-goatcounter-title="Google Play click: {esc(campaign)}">'
+            f'<span class="btn-kicker">Android</span>{esc(label)}</a>')
+
+
+def store_buttons(campaign: str) -> str:
+    return store_button(campaign) + play_button(campaign)
+
+
 def cta_band(campaign: str, heading="Log today. Beat last time. Give God the glory.",
-             text="Iron & Amen is a free iPhone logbook built for Christians who lift: last session's sets sit above today's, 24 programs, a rest timer with a King James verse, and a daily verse you can switch off.") -> str:
+             text="Iron & Amen is a free logbook for iPhone and Android, built for Christians who lift: last session's sets sit above today's, 24 programs, a rest timer with a King James verse, and a daily verse you can switch off.") -> str:
     return f"""<aside class="cta-band" aria-label="Download Iron &amp; Amen">
   <div class="wrap cta-inner">
-    <div><p class="eyebrow">Iron &amp; Amen for iPhone</p><h2>{esc(heading)}</h2><p>{esc(text)}</p></div>
-    <div class="cta-actions">{store_button(campaign)}<a class="btn btn-ghost" href="{url('/features/')}">See every feature</a></div>
+    <div><p class="eyebrow">Iron &amp; Amen for iPhone and Android</p><h2>{esc(heading)}</h2><p>{esc(text)}</p></div>
+    <div class="cta-actions">{store_buttons(campaign)}<a class="btn btn-ghost" href="{url('/features/')}">See every feature</a></div>
   </div>
 </aside>"""
 
@@ -213,7 +230,7 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
       <nav aria-label="Main"><ul>{nav}</ul></nav>
     </details>
     <nav class="nav-wide" aria-label="Main"><ul>{nav}</ul></nav>
-    {store_button(campaign + '-header', 'Get the app', 'btn btn-store btn-sm')}
+    <a class="btn btn-store btn-sm" href="{url('/download/')}">Get the app</a>
   </div>
 </header>
 <main id="main">
@@ -222,12 +239,12 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div><p class="brand">{logo}<span class="wordmark">IRON <em>&amp;</em> AMEN</span></p><p class="slogan">{esc(CONFIG['tagline'])}<br>{esc(CONFIG['tagline_2'])}</p>
-      {store_button(campaign + '-footer')}</div>
+      <div class="cta-actions">{store_buttons(campaign + '-footer')}</div></div>
     <div><h2>Read</h2><ul><li><a href="{url('/blog/')}">Blog</a></li><li><a href="{url('/christian-fitness/')}">Christian Fitness</a></li><li><a href="{url('/workout-programs/')}">Workout Programs</a></li><li><a href="{url('/exercise-guides/')}">Exercise Guides</a></li><li><a href="{url('/resources/')}">Fitness Resources</a></li></ul></div>
     <div><h2>App</h2><ul><li><a href="{url('/features/')}">Features</a></li><li><a href="{url('/download/')}">Download</a></li><li><a href="{url('/support.html')}">Support</a></li><li><a href="{url('/privacy.html')}">App privacy policy</a></li></ul></div>
     <div><h2>About</h2><ul><li><a href="{url('/about/')}">About Iron &amp; Amen</a></li><li><a href="{url('/author/iron-and-amen-team/')}">Our writers</a></li><li><a href="{url('/contact/')}">Contact</a></li><li><a href="{url('/privacy/')}">Website privacy</a></li><li><a href="{url('/feed.xml')}">RSS feed</a></li></ul></div>
   </div>
-  <div class="wrap fine"><p>&copy; {TODAY.year} {esc(CONFIG['publisher'])}. Scripture quotations are from the King James Version (public domain in the United States). Content is for general education and is not medical advice. Apple and App Store are trademarks of Apple Inc.</p></div>
+  <div class="wrap fine"><p>&copy; {TODAY.year} {esc(CONFIG['publisher'])}. Scripture quotations are from the King James Version (public domain in the United States). Content is for general education and is not medical advice. Apple and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.</p></div>
 </footer>
 {analytics}
 </body>
@@ -251,7 +268,7 @@ def org_ld():
     return {"@type": "Organization", "@id": BASE_URL + "/#org", "name": CONFIG["site_name"],
             "url": BASE_URL + "/", "slogan": CONFIG["tagline"],
             **({"logo": abs_url(CONFIG["logo_path"])} if CONFIG.get("logo_path") else {}),
-            "sameAs": [CONFIG["app_store_url"]]}
+            "sameAs": [CONFIG["app_store_url"], CONFIG["google_play_url"]]}
 
 
 def breadcrumb_ld(items):
@@ -262,8 +279,8 @@ def breadcrumb_ld(items):
 
 def app_ld():
     return {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Iron & Amen",
-            "operatingSystem": "iOS 17.0 or later", "applicationCategory": "HealthApplication",
-            "url": CONFIG["app_store_url"], "downloadUrl": CONFIG["app_store_url"],
+            "operatingSystem": "iOS 17.0 or later, Android 8.0 or later", "applicationCategory": "HealthApplication",
+            "url": CONFIG["app_store_url"], "downloadUrl": [CONFIG["app_store_url"], CONFIG["google_play_url"]],
             "description": "A free bodybuilding and workout logbook for Christians who lift.",
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@id": BASE_URL + "/#org"}}
@@ -405,7 +422,7 @@ def render_page(meta, body_md, posts):
     if CONFIG.get("goatcounter_code"):
         analytics = ("We count page views with [GoatCounter](https://www.goatcounter.com/help/privacy), a privacy-friendly "
                      "service that uses no cookies and doesn't track you across sites. We also count clicks on our App Store "
-                     "buttons to learn which articles help people find the app. A click is not a download, and we can't see who you are.")
+                     "and Google Play buttons to learn which articles help people find the app. A click is not a download, and we can't see who you are.")
     else:
         analytics = "We don't currently use analytics, cookies or tracking scripts on this website."
     body_md = body_md.replace("{{ANALYTICS}}", analytics)
@@ -424,7 +441,7 @@ def render_page(meta, body_md, posts):
     <p class="eyebrow">Christian strength training</p>
     <h1>{esc(meta['headline'])}</h1>
     <p class="dek">{esc(meta['dek'])}</p>
-    <div class="cta-actions">{store_button(campaign + '-hero')}<a class="btn btn-ghost" href="{url('/blog/')}">Read the blog</a></div>
+    <div class="cta-actions">{store_buttons(campaign + '-hero')}<a class="btn btn-ghost" href="{url('/blog/')}">Read the blog</a></div>
     <p class="verse">“{esc(meta['verse_text'])}” <cite>{esc(meta['verse_ref'])} (KJV)</cite></p>
     <p class="hero-art" aria-hidden="true"><span>Your</span><span>Strength.</span><span class="gold">His</span><span class="gold">Glory.</span></p>
   </div>

@@ -1,5 +1,5 @@
 # Internal link health
-Checked 2026-12-24.
+Checked 2026-12-26.
 
 | Article | In-body links in | In-body links out |
 |---|---|---|
