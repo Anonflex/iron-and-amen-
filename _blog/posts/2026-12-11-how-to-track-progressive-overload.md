@@ -92,7 +92,7 @@ Notice that session 2 and 3 weren't failures. Every one of them beat the logbook
 - **Most dumbbell and machine work:** 8–12 reps.
 - **Small muscles and isolation lifts** (curls, raises, calves): 10–15 or 12–20 reps.
 
-Our [beginner push pull legs template](/blog/push-pull-legs-split/) uses these same ranges, so you can run double progression on every exercise from day one.
+Our [beginner push pull legs template](/blog/push-pull-legs-split/) and our [12-week full-body plan for new lifters](/blog/beginner-gym-workout-plan/) use these same ranges, so you can run double progression on every exercise from day one.
 
 The ACSM guidelines note that heavier loads with 2–3 sets per exercise favor strength, while higher weekly volume, around 10 sets per muscle group, favors muscle growth. Either way, the logbook works the same.
 

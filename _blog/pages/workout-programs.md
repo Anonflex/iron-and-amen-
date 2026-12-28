@@ -22,7 +22,7 @@ The American College of Sports Medicine's 2026 resistance-training guidelines pu
 
 ## Three days: full body
 
-Train Monday, Wednesday and Friday (or any three days with a rest day between). Each session includes a squat or leg press, a hinge such as a Romanian deadlift, a horizontal press, a row, a vertical press or pulldown, and one or two smaller movements for arms, calves or core. Beginners do very well here.
+Train Monday, Wednesday and Friday (or any three days with a rest day between). Each session includes a squat or leg press, a hinge such as a Romanian deadlift, a horizontal press, a row, a vertical press or pulldown, and one or two smaller movements for arms, calves or core. Beginners do very well here, and our [12-week beginner gym routine](/blog/beginner-gym-workout-plan/) lays out both workouts set by set.
 
 ## Four days: upper / lower
 

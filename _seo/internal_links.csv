@@ -1,58 +1,66 @@
 source_url,destination_url,anchor_text,relationship,status,first_seen,last_checked
-/about/,/author/iron-and-amen-team/,editorial standards,page,ok,2026-12-11,2026-12-26
-/about/,/blog/,The blog,page,ok,2026-12-11,2026-12-26
-/about/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-26
-/about/,/contact/,Contact us,page,ok,2026-12-11,2026-12-26
-/about/,/exercise-guides/,Exercise guides,to-pillar,ok,2026-12-11,2026-12-26
-/about/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-26
-/blog/best-christian-workout-apps/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-14,2026-12-26
-/blog/best-christian-workout-apps/,/blog/category/app-comparisons/,app comparison,to-pillar,ok,2026-12-14,2026-12-26
-/blog/best-christian-workout-apps/,/blog/how-to-track-progressive-overload/,tracking progressive overload,cross-cluster,ok,2026-12-14,2026-12-26
-/blog/best-christian-workout-apps/,/blog/is-bodybuilding-a-sin/,"pride, vanity and whether bodybuilding is a sin",cross-cluster,ok,2026-12-17,2026-12-26
-/blog/best-christian-workout-apps/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-14,2026-12-26
-/blog/best-christian-workout-apps/,/features/,features page,conversion,ok,2026-12-14,2026-12-26
-/blog/bible-verses-for-strength/,/blog/bible-verses-for-weightlifting/,25 KJV Bible verses for weightlifting,same-cluster,ok,2026-12-24,2026-12-26
-/blog/bible-verses-for-strength/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-24,2026-12-26
-/blog/bible-verses-for-strength/,/features/,Iron &amp; Amen features page,conversion,ok,2026-12-24,2026-12-26
-/blog/bible-verses-for-weightlifting/,/blog/best-christian-workout-apps/,seven Christian fitness apps,cross-cluster,ok,2026-12-14,2026-12-26
-/blog/bible-verses-for-weightlifting/,/blog/bible-verses-for-strength/,KJV verses for strength when you feel weak,same-cluster,ok,2026-12-24,2026-12-26
-/blog/bible-verses-for-weightlifting/,/blog/how-to-track-progressive-overload/,how to track progressive overload,cross-cluster,ok,2026-12-11,2026-12-26
-/blog/bible-verses-for-weightlifting/,/blog/is-bodybuilding-a-sin/,is bodybuilding a sin?,same-cluster,ok,2026-12-17,2026-12-26
-/blog/bible-verses-for-weightlifting/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-26
-/blog/how-to-track-progressive-overload/,/blog/best-christian-workout-apps/,honest comparison of Christian workout apps,cross-cluster,ok,2026-12-14,2026-12-26
-/blog/how-to-track-progressive-overload/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-11,2026-12-26
-/blog/how-to-track-progressive-overload/,/blog/push-pull-legs-split/,beginner push pull legs template,cross-cluster,ok,2026-12-21,2026-12-26
-/blog/how-to-track-progressive-overload/,/features/,features page,conversion,ok,2026-12-11,2026-12-26
-/blog/how-to-track-progressive-overload/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-26
-/blog/is-bodybuilding-a-sin/,/blog/bible-verses-for-strength/,Bible verses for strength when you feel weak,same-cluster,ok,2026-12-24,2026-12-26
-/blog/is-bodybuilding-a-sin/,/blog/bible-verses-for-weightlifting/,25 KJV Bible verses for weightlifting,same-cluster,ok,2026-12-17,2026-12-26
-/blog/is-bodybuilding-a-sin/,/blog/how-to-track-progressive-overload/,tracking progressive overload,cross-cluster,ok,2026-12-17,2026-12-26
-/blog/is-bodybuilding-a-sin/,/blog/push-pull-legs-split/,rotating push pull legs split,cross-cluster,ok,2026-12-21,2026-12-26
-/blog/is-bodybuilding-a-sin/,/christian-fitness/,Christian fitness and training to the glory of God,to-pillar,ok,2026-12-17,2026-12-26
-/blog/is-bodybuilding-a-sin/,/features/,Iron &amp; Amen features page,conversion,ok,2026-12-17,2026-12-26
-/blog/push-pull-legs-split/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-21,2026-12-26
-/blog/push-pull-legs-split/,/blog/how-to-track-progressive-overload/,how to track progressive overload,cross-cluster,ok,2026-12-21,2026-12-26
-/blog/push-pull-legs-split/,/exercise-guides/,exercise guides,to-pillar,ok,2026-12-21,2026-12-26
-/blog/push-pull-legs-split/,/features/,features page,conversion,ok,2026-12-21,2026-12-26
-/blog/push-pull-legs-split/,/workout-programs/,workout programs guide,to-pillar,ok,2026-12-21,2026-12-26
-/christian-fitness/,/blog/best-christian-workout-apps/,Best Christian workout apps,page,ok,2026-12-14,2026-12-26
-/christian-fitness/,/blog/bible-verses-for-strength/,Bible verses for strength (KJV),page,ok,2026-12-24,2026-12-26
-/christian-fitness/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting (KJV),page,ok,2026-12-11,2026-12-26
-/christian-fitness/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-26
-/christian-fitness/,/blog/is-bodybuilding-a-sin/,Is bodybuilding a sin?,page,ok,2026-12-17,2026-12-26
-/contact/,/support.html,support page,page,ok,2026-12-11,2026-12-26
-/download/,/contact/,contact us,page,ok,2026-12-11,2026-12-26
-/download/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-26
-/download/,/support.html,support,page,ok,2026-12-11,2026-12-26
-/exercise-guides/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-26
-/exercise-guides/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-26
-/features/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-26
-/privacy/,/contact/,contact page,page,ok,2026-12-11,2026-12-26
-/privacy/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-26
-/resources/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,page,ok,2026-12-11,2026-12-26
-/resources/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-26
-/resources/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-26
-/resources/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-26
-/workout-programs/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-26
-/workout-programs/,/blog/push-pull-legs-split/,push pull legs guide for beginners,page,ok,2026-12-21,2026-12-26
-/workout-programs/,/features/,See all features,conversion,ok,2026-12-11,2026-12-26
+/about/,/author/iron-and-amen-team/,editorial standards,page,ok,2026-12-11,2026-12-28
+/about/,/blog/,The blog,page,ok,2026-12-11,2026-12-28
+/about/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-28
+/about/,/contact/,Contact us,page,ok,2026-12-11,2026-12-28
+/about/,/exercise-guides/,Exercise guides,to-pillar,ok,2026-12-11,2026-12-28
+/about/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-28
+/blog/beginner-gym-workout-plan/,/blog/bible-verses-for-strength/,Bible verses for strength,cross-cluster,ok,2026-12-28,2026-12-28
+/blog/beginner-gym-workout-plan/,/blog/how-to-track-progressive-overload/,how to track progressive overload with a simple logbook,cross-cluster,ok,2026-12-28,2026-12-28
+/blog/beginner-gym-workout-plan/,/blog/push-pull-legs-split/,push pull legs split for beginners,same-cluster,ok,2026-12-28,2026-12-28
+/blog/beginner-gym-workout-plan/,/features/,features page,conversion,ok,2026-12-28,2026-12-28
+/blog/beginner-gym-workout-plan/,/workout-programs/,workout programs guide,to-pillar,ok,2026-12-28,2026-12-28
+/blog/best-christian-workout-apps/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-14,2026-12-28
+/blog/best-christian-workout-apps/,/blog/category/app-comparisons/,app comparison,to-pillar,ok,2026-12-14,2026-12-28
+/blog/best-christian-workout-apps/,/blog/how-to-track-progressive-overload/,tracking progressive overload,cross-cluster,ok,2026-12-14,2026-12-28
+/blog/best-christian-workout-apps/,/blog/is-bodybuilding-a-sin/,"pride, vanity and whether bodybuilding is a sin",cross-cluster,ok,2026-12-17,2026-12-28
+/blog/best-christian-workout-apps/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-14,2026-12-28
+/blog/best-christian-workout-apps/,/features/,features page,conversion,ok,2026-12-14,2026-12-28
+/blog/bible-verses-for-strength/,/blog/bible-verses-for-weightlifting/,25 KJV Bible verses for weightlifting,same-cluster,ok,2026-12-24,2026-12-28
+/blog/bible-verses-for-strength/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-24,2026-12-28
+/blog/bible-verses-for-strength/,/features/,Iron &amp; Amen features page,conversion,ok,2026-12-24,2026-12-28
+/blog/bible-verses-for-weightlifting/,/blog/best-christian-workout-apps/,seven Christian fitness apps,cross-cluster,ok,2026-12-14,2026-12-28
+/blog/bible-verses-for-weightlifting/,/blog/bible-verses-for-strength/,KJV verses for strength when you feel weak,same-cluster,ok,2026-12-24,2026-12-28
+/blog/bible-verses-for-weightlifting/,/blog/how-to-track-progressive-overload/,how to track progressive overload,cross-cluster,ok,2026-12-11,2026-12-28
+/blog/bible-verses-for-weightlifting/,/blog/is-bodybuilding-a-sin/,is bodybuilding a sin?,same-cluster,ok,2026-12-17,2026-12-28
+/blog/bible-verses-for-weightlifting/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-28
+/blog/how-to-track-progressive-overload/,/blog/beginner-gym-workout-plan/,12-week full-body plan for new lifters,cross-cluster,ok,2026-12-28,2026-12-28
+/blog/how-to-track-progressive-overload/,/blog/best-christian-workout-apps/,honest comparison of Christian workout apps,cross-cluster,ok,2026-12-14,2026-12-28
+/blog/how-to-track-progressive-overload/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-11,2026-12-28
+/blog/how-to-track-progressive-overload/,/blog/push-pull-legs-split/,beginner push pull legs template,cross-cluster,ok,2026-12-21,2026-12-28
+/blog/how-to-track-progressive-overload/,/features/,features page,conversion,ok,2026-12-11,2026-12-28
+/blog/how-to-track-progressive-overload/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-28
+/blog/is-bodybuilding-a-sin/,/blog/bible-verses-for-strength/,Bible verses for strength when you feel weak,same-cluster,ok,2026-12-24,2026-12-28
+/blog/is-bodybuilding-a-sin/,/blog/bible-verses-for-weightlifting/,25 KJV Bible verses for weightlifting,same-cluster,ok,2026-12-17,2026-12-28
+/blog/is-bodybuilding-a-sin/,/blog/how-to-track-progressive-overload/,tracking progressive overload,cross-cluster,ok,2026-12-17,2026-12-28
+/blog/is-bodybuilding-a-sin/,/blog/push-pull-legs-split/,rotating push pull legs split,cross-cluster,ok,2026-12-21,2026-12-28
+/blog/is-bodybuilding-a-sin/,/christian-fitness/,Christian fitness and training to the glory of God,to-pillar,ok,2026-12-17,2026-12-28
+/blog/is-bodybuilding-a-sin/,/features/,Iron &amp; Amen features page,conversion,ok,2026-12-17,2026-12-28
+/blog/push-pull-legs-split/,/blog/beginner-gym-workout-plan/,full-body beginner gym workout plan,same-cluster,ok,2026-12-28,2026-12-28
+/blog/push-pull-legs-split/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,cross-cluster,ok,2026-12-21,2026-12-28
+/blog/push-pull-legs-split/,/blog/how-to-track-progressive-overload/,how to track progressive overload,cross-cluster,ok,2026-12-21,2026-12-28
+/blog/push-pull-legs-split/,/exercise-guides/,exercise guides,to-pillar,ok,2026-12-21,2026-12-28
+/blog/push-pull-legs-split/,/features/,features page,conversion,ok,2026-12-21,2026-12-28
+/blog/push-pull-legs-split/,/workout-programs/,workout programs guide,to-pillar,ok,2026-12-21,2026-12-28
+/christian-fitness/,/blog/best-christian-workout-apps/,Best Christian workout apps,page,ok,2026-12-14,2026-12-28
+/christian-fitness/,/blog/bible-verses-for-strength/,Bible verses for strength (KJV),page,ok,2026-12-24,2026-12-28
+/christian-fitness/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting (KJV),page,ok,2026-12-11,2026-12-28
+/christian-fitness/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-28
+/christian-fitness/,/blog/is-bodybuilding-a-sin/,Is bodybuilding a sin?,page,ok,2026-12-17,2026-12-28
+/contact/,/support.html,support page,page,ok,2026-12-11,2026-12-28
+/download/,/contact/,contact us,page,ok,2026-12-11,2026-12-28
+/download/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-28
+/download/,/support.html,support,page,ok,2026-12-11,2026-12-28
+/exercise-guides/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-28
+/exercise-guides/,/workout-programs/,workout programs,to-pillar,ok,2026-12-11,2026-12-28
+/features/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-28
+/privacy/,/contact/,contact page,page,ok,2026-12-11,2026-12-28
+/privacy/,/privacy.html,app privacy policy,page,ok,2026-12-11,2026-12-28
+/resources/,/blog/bible-verses-for-weightlifting/,Bible verses for weightlifting,page,ok,2026-12-11,2026-12-28
+/resources/,/blog/how-to-track-progressive-overload/,How to track progressive overload,page,ok,2026-12-11,2026-12-28
+/resources/,/christian-fitness/,Christian fitness,to-pillar,ok,2026-12-11,2026-12-28
+/resources/,/workout-programs/,Workout programs,to-pillar,ok,2026-12-11,2026-12-28
+/workout-programs/,/blog/beginner-gym-workout-plan/,12-week beginner gym routine,page,ok,2026-12-28,2026-12-28
+/workout-programs/,/blog/how-to-track-progressive-overload/,how to track progressive overload,page,ok,2026-12-11,2026-12-28
+/workout-programs/,/blog/push-pull-legs-split/,push pull legs guide for beginners,page,ok,2026-12-21,2026-12-28
+/workout-programs/,/features/,See all features,conversion,ok,2026-12-11,2026-12-28

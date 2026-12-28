@@ -66,7 +66,7 @@ The American College of Sports Medicine's 2026 resistance-training guidelines re
 
 A three-day push pull legs split hits chest, back and legs once each per week. That still beats doing nothing. The ACSM guidelines are clear that the biggest gain comes from going from no training to some, and consistency matters more than clever programming. But if three days is all you have, a full-body plan gives you twice-a-week frequency in the same time. Our [workout programs guide](/workout-programs/) shows how to choose a split by the number of days you can train.
 
-So the honest answer is this: push pull legs suits beginners who have four, five or six days available and enjoy shorter, focused sessions. If you're a three-day lifter, start with full body and come back to PPL when your schedule opens up.
+So the honest answer is this: push pull legs suits beginners who have four, five or six days available and enjoy shorter, focused sessions. If you're a three-day lifter, start with a [full-body beginner gym workout plan](/blog/beginner-gym-workout-plan/) and come back to PPL when your schedule opens up.
 
 ## Push pull legs schedule: three ways to run it
 
