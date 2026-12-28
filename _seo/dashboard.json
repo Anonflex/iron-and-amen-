@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "articles": {
-  "published": 6,
+  "published": 7,
   "scheduled_or_draft_files": 0,
   "list": [
    {
@@ -51,16 +51,18 @@
     "live": true,
     "category": "christian-fitness",
     "primary_keyword": "bible verses for strength"
+   },
+   {
+    "title": "Beginner Gym Workout Plan: Your First 12 Weeks",
+    "slug": "beginner-gym-workout-plan",
+    "date": "2026-12-28",
+    "live": true,
+    "category": "workout-programs",
+    "primary_keyword": "beginner gym workout plan"
    }
   ]
  },
  "upcoming": [
-  {
-   "publish_date": "2026-12-28",
-   "title": "Beginner Gym Workout Plan: Your First 12 Weeks",
-   "primary_keyword": "beginner gym workout plan",
-   "status": "planned"
-  },
   {
    "publish_date": "2026-12-31",
    "title": "Christian Fitness Goals for the New Year That Honor God",
@@ -101,6 +103,12 @@
    "publish_date": "2027-01-21",
    "title": "Your Body Is a Temple: What 1 Corinthians 6:19-20 Really Means",
    "primary_keyword": "body is a temple bible verse",
+   "status": "planned"
+  },
+  {
+   "publish_date": "2027-01-25",
+   "title": "Upper Lower Split: A 4-Day Workout Plan",
+   "primary_keyword": "upper lower split",
    "status": "planned"
   }
  ],
@@ -246,7 +254,7 @@
   ]
  },
  "links": {
-  "in_body_links": 57,
+  "in_body_links": 65,
   "broken": 0,
   "orphans": "none"
  },

@@ -1,9 +1,9 @@
 # Iron & Amen SEO dashboard
-Generated 2026-12-24 from real data files only.
+Generated 2026-12-28 from real data files only.
 
 | Metric | Value |
 |---|---|
-| Published articles | 6 |
+| Published articles | 7 |
 | Indexed articles | _Search Console indexing export: not connected_ |
 | Organic clicks | _Search Console: not connected_ |
 | Organic impressions | — |
@@ -12,13 +12,12 @@ Generated 2026-12-24 from real data files only.
 | App Store button clicks | _analytics: not connected_ |
 | Confirmed downloads (App Store campaigns) | _campaign links: not set up_ |
 | Keywords tracked / with volume+KD | 106 / 0 |
-| In-body internal links / broken | 57 / 0 |
+| In-body internal links / broken | 65 / 0 |
 | Orphan articles | none |
 | API spend to date | $0.00 |
 
 ## Upcoming
 
-- 2026-12-28: Beginner Gym Workout Plan: Your First 12 Weeks (beginner gym workout plan) [planned]
 - 2026-12-31: Christian Fitness Goals for the New Year That Honor God (christian new year fitness goals) [planned]
 - 2027-01-04: 3-Day Full Body Workout Split for Beginners (3 day workout split) [planned]
 - 2027-01-07: What Does the Bible Say About Exercise? (what does the bible say about exercise) [planned]
@@ -26,6 +25,7 @@ Generated 2026-12-24 from real data files only.
 - 2027-01-14: Christian Gym Motivation: 10 Ways to Keep Going When You Want to Quit (christian gym motivation) [planned]
 - 2027-01-18: Hevy Alternatives: Free Workout Trackers Compared (hevy alternatives) [planned]
 - 2027-01-21: Your Body Is a Temple: What 1 Corinthians 6:19-20 Really Means (body is a temple bible verse) [planned]
+- 2027-01-25: Upper Lower Split: A 4-Day Workout Plan (upper lower split) [planned]
 
 ## Top keyword opportunities
 
