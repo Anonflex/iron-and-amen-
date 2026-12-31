@@ -148,7 +148,7 @@ Ministries have written well about the theology of this question. What most of t
 
 ### Train for a purpose bigger than the mirror
 
-Write down why you train. Good reasons include health, energy for your family, strength to serve, discipline and enjoying a gift. Paul used athletic training as a picture of self-control: "every man that striveth for the mastery is temperate in all things" (1 Corinthians 9:25). Temperance means training hard without letting training rule you.
+Write down why you train. Good reasons include health, energy for your family, strength to serve, discipline and enjoying a gift. Paul used athletic training as a picture of self-control: "every man that striveth for the mastery is temperate in all things" (1 Corinthians 9:25). Temperance means training hard without letting training rule you. If you're doing this at the start of a year, our guide to [Christian fitness goals that honor God](/blog/christian-new-year-fitness-goals/) turns those reasons into goals you can keep.
 
 ### Measure performance more than appearance
 

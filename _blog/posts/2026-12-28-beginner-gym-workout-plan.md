@@ -181,6 +181,6 @@ Every training feature is free. The app shows a small banner ad outside your wor
 
 Bodily training has real value, and Scripture says so plainly while putting it in its place: "For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come." (1 Timothy 4:8). Paul isn't telling Timothy to skip the gym. He's ranking things. Exercise profits a little; godliness profits in everything. Train your body, and keep it second.
 
-And don't despise a slow start. "For who hath despised the day of small things?" (Zechariah 4:10). The prophet was speaking about the rebuilding of the temple, not about lifting, but the principle carries: small beginnings, faithfully continued, matter. Your first goblet squat with a light dumbbell is a day of small things. Show up for twelve weeks and see what those days add up to.
+And don't despise a slow start. "For who hath despised the day of small things?" (Zechariah 4:10). The prophet was speaking about the rebuilding of the temple, not about lifting, but the principle carries: small beginnings, faithfully continued, matter. Your first goblet squat with a light dumbbell is a day of small things. Show up for twelve weeks and see what those days add up to. If this plan is part of a New Year resolution, here's how to set [new year fitness goals that keep God first](/blog/christian-new-year-fitness-goals/).
 
 For Scripture to carry into your sessions, read our [Bible verses for strength](/blog/bible-verses-for-strength/).
