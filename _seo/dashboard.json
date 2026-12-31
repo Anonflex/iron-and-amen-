@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-31",
  "articles": {
-  "published": 7,
+  "published": 8,
   "scheduled_or_draft_files": 0,
   "list": [
    {
@@ -59,16 +59,18 @@
     "live": true,
     "category": "workout-programs",
     "primary_keyword": "beginner gym workout plan"
+   },
+   {
+    "title": "Christian Fitness Goals for the New Year That Honor God",
+    "slug": "christian-new-year-fitness-goals",
+    "date": "2026-12-31",
+    "live": true,
+    "category": "christian-fitness",
+    "primary_keyword": "christian new year fitness goals"
    }
   ]
  },
  "upcoming": [
-  {
-   "publish_date": "2026-12-31",
-   "title": "Christian Fitness Goals for the New Year That Honor God",
-   "primary_keyword": "christian new year fitness goals",
-   "status": "planned"
-  },
   {
    "publish_date": "2027-01-04",
    "title": "3-Day Full Body Workout Split for Beginners",
@@ -109,6 +111,12 @@
    "publish_date": "2027-01-25",
    "title": "Upper Lower Split: A 4-Day Workout Plan",
    "primary_keyword": "upper lower split",
+   "status": "planned"
+  },
+  {
+   "publish_date": "2027-01-28",
+   "title": "Glorifying God Through Fitness: A Practical Guide",
+   "primary_keyword": "glorifying god through fitness",
    "status": "planned"
   }
  ],
@@ -254,7 +262,7 @@
   ]
  },
  "links": {
-  "in_body_links": 65,
+  "in_body_links": 73,
   "broken": 0,
   "orphans": "none"
  },
