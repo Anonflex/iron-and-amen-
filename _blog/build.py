@@ -244,7 +244,7 @@ def layout(*, title: str, description: str, path: str, body: str, og_type="websi
     <div><h2>App</h2><ul><li><a href="{url('/features/')}">Features</a></li><li><a href="{url('/download/')}">Download</a></li><li><a href="{url('/support.html')}">Support</a></li><li><a href="{url('/privacy.html')}">App privacy policy</a></li></ul></div>
     <div><h2>About</h2><ul><li><a href="{url('/about/')}">About Iron &amp; Amen</a></li><li><a href="{url('/author/iron-and-amen-team/')}">Our writers</a></li><li><a href="{url('/contact/')}">Contact</a></li><li><a href="{url('/privacy/')}">Website privacy</a></li><li><a href="{url('/feed.xml')}">RSS feed</a></li></ul></div>
   </div>
-  <div class="wrap fine"><p>&copy; {TODAY.year} {esc(CONFIG['publisher'])}. Scripture quotations are from the King James Version (public domain in the United States). Content is for general education and is not medical advice. Apple and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.</p></div>
+  <div class="wrap fine"><p>&copy; {TODAY.year} {esc(CONFIG['publisher'])}. Scripture quotations are from the King James Version (public domain in the United States). Content is for general education and is not medical advice. Apple and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.</p><p>Website by <a href="https://238webworks.com/">238 Webworks</a>.</p></div>
 </footer>
 {analytics}
 </body>
